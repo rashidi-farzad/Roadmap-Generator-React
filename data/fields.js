@@ -1,6 +1,6 @@
 export default [
   {
-    id: "front-end",
+    id: "Front-end",
     title: "فرانت‌اند",
     technologies: [
       {
@@ -42,7 +42,7 @@ export default [
     ],
   },
   {
-    id: "back-end",
+    id: "Back-end",
     title: "بک‌اند",
     technologies: [
       {
@@ -84,7 +84,7 @@ export default [
     ],
   },
   {
-    id: "security",
+    id: "Security",
     title: "امنیت",
     technologies: [
       {
@@ -120,7 +120,7 @@ export default [
     ],
   },
   {
-    id: "ai",
+    id: "AI",
     title: "هوش مصنوعی",
     technologies: [
       {
